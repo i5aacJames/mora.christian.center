@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mora Christian Center</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      background-color: #f9f9f9;
+      scroll-behavior: smooth;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #6baed6, #4292c6);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 { margin: 0; font-size: 3em; }
+    header p { font-size: 1.2em; color: #e0eaf4; margin-top: 10px; }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #e0eaf4;
+      padding: 15px 0;
+      position: sticky;
+      top: 120px;
+      z-index: 999;
+    }
+    nav a {
+      margin: 0 20px;
+      font-weight: bold;
+      color: #2c3e50;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #1a5276; }
+
+    /* Sections */
+    section {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 40px;
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    section h2 { color: #2c3e50; font-size: 2em; margin-bottom: 20px; }
